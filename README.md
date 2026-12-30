@@ -4,7 +4,11 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy un Analista QA apasionado por la calidad y la programación. Me destaco por mi responsabilidad, compromiso y atención al detalle, tanto en trabajo en equipo como en proyectos individuales. Siempre busco superarme, aprendiendo continuamente y enfrentando nuevos desafíos con entusiasmo.
+Soy Analista QA con experiencia en testing manual y automatizado, enfocado en garantizar la calidad y confiabilidad del software.
+
+Cuento con conocimientos en diseño y ejecución de casos de prueba, testing funcional, pruebas de API y automatización de pruebas End-to-End (E2E).
+
+Me caracterizo por mi responsabilidad, compromiso y atención al detalle. Me interesa seguir desarrollando mis habilidades técnicas, incorporar nuevas herramientas y enfrentar desafíos que me permitan crecer profesionalmente en el área de Quality Assurance.
 
 ---
 
@@ -22,9 +26,9 @@ Soy un Analista QA apasionado por la calidad y la programación. Me destaco por 
 
 * [Playwright-Cucumber-BDD](https://github.com/MaxiFernandes/Playwright-Cucumber-BDD)
 * [Automation-Testing-Cypress](https://github.com/MaxiFernandes/Automation-Testing-Cypress)
-* [PostmanAPITesging](https://github.com/MaxiFernandes/Postman-API-Testing)
-* [JavaScriptCoderHouse](https://github.com/MaxiFernandes/Javascript-Coderhouse)
-* [TestingQACoderHouse](https://github.com/MaxiFernandes/Testing-QA-Manual-Coderhouse)
+* [Postman-API-Tesging](https://github.com/MaxiFernandes/Postman-API-Testing)
+* [JavaScript-CoderHouse](https://github.com/MaxiFernandes/Javascript-Coderhouse)
+* [Testing-QA-CoderHouse](https://github.com/MaxiFernandes/Testing-QA-Manual-Coderhouse)
 
 ---
 
